@@ -1,0 +1,27 @@
+## 4. Обновляем `lib/main.dart`:
+
+```dart
+import 'package:flutter/material.dart';
+import 'screens/home_screen.dart';
+
+void main() {
+  runApp(const BlocklyConstructorApp());
+}
+
+class BlocklyConstructorApp extends StatelessWidget {
+  const BlocklyConstructorApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Blockly Constructor',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        primarySwatch: Colors.indigo,
+        useMaterial3: true,
+        visualDensity: VisualDensity.adaptivePlatformDensity,
+      ),
+      home: const HomeScreen(),
+    );
+  }
+}
