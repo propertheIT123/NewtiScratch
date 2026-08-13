@@ -1,0 +1,20 @@
+lib/
+├── main.dart
+├── models/
+│   ├── block.dart
+│   ├── sprite.dart
+│   └── project.dart
+├── screens/
+│   ├── home_screen.dart
+│   ├── editor_screen.dart
+│   └── preview_screen.dart
+├── widgets/
+│   ├── block_palette.dart
+│   ├── workspace_area.dart
+│   ├── block_widget.dart
+│   └── sprite_panel.dart
+├── services/
+│   ├── code_generator.dart
+│   └── project_storage.dart
+└── theme/
+    └── app_theme.dart
